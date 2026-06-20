@@ -34,16 +34,16 @@
     "lodash": "^4.17.15"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "4.4.1",
-    "@vue/cli-plugin-eslint": "4.4.1",
-    "@vue/cli-service": "4.4.1",
+    "@vue/cli-plugin-babel": "5.0.9",
+    "@vue/cli-plugin-eslint": "5.0.9",
+    "@vue/cli-service": "5.0.9",
     "@vue/eslint-config-airbnb": "5.0.2",
     "babel-eslint": "10.1.0",
     "copyfiles": "^2.3.0",
     "core-js": "3.6.5",
     "eslint": "7.1.0",
     "eslint-plugin-vue": "6.2.2",
-    "node-sass": "^4.14.1",
+    "node-sass": "^9.0.0",
     "sass-loader": "^8.0.2",
     "vue": "2.6.11",
     "vue-template-compiler": "2.6.11"
